@@ -202,13 +202,6 @@ cd backend
 pytest
 ```
 
-## Resume Bullet
-
-**AI Agent Data Workflow Assistant** | Python, FastAPI, LangGraph, Groq, RAG, PostgreSQL, React  
-- Built an agentic AI backend assistant to analyze data workflows, route technical queries, and generate context-aware responses over workflow docs, logs, and incidents.  
-- Designed LangGraph workflows for retrieval, tool execution, query classification, validation, and structured output generation.  
-- Improved reliability through prompt testing, schema validation, debugging workflows, and evaluation loops across sample workflow-analysis queries.
-
 ## Next Improvements
 
 - Add pgvector embeddings for semantic RAG retrieval.
